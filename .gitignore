@@ -1,0 +1,8 @@
+# Dependencias de Node
+node_modules/
+
+# Archivo de caché (para que cada usuario genere su propio aprendizaje)
+sqf_cache.json
+
+# Archivos de entorno (si en el futuro añades variables privadas)
+.env
